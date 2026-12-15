@@ -16,6 +16,9 @@ watch-of:
     mother's romantic interest. Marty must repair the damage to history by
     rekindling his parents' romance and - with the help of his eccentric
     inventor friend Doc Brown - return to 1985.
+tags:
+- O
+- F
 progress: finished
 rating: '5'
 rewatch:

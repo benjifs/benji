@@ -15,6 +15,8 @@ watch-of:
     because of his drinking, arrives in Las Vegas to drink himself to death.
     There, he meets and forms an uneasy friendship and non-interference pact
     with prostitute Sera.
+tags:
+- nicvember
 progress: finished
 updated: '2026-12-07T01:50:45.831Z'
 client_id: 'https://sparkles.sploot.com/id'
