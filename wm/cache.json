@@ -12511,6 +12511,28 @@
       "like-of": "https://www.benji.dog/notes/1789337867/"
     }
   ],
+  "notes--1797395278": [
+    {
+      "source": "https://dead.garden/notes/2026.html#88797",
+      "target": "https://www.benji.dog/notes/1797395278/",
+      "parsed": "2026-12-17T00:01:29.709Z",
+      "type": "like",
+      "id": "88797",
+      "like-of": "https://www.benji.dog/notes/1797395278/",
+      "content": {
+        "value": "i literally said 'jaaa' out loud lol",
+        "html": "i literally said 'jaaa' out loud lol"
+      },
+      "url": "#88797",
+      "author": {
+        "type": "h-card",
+        "value": "Jo",
+        "url": "https://dead.garden",
+        "photo": "https://dead.garden/icon.png",
+        "name": "Jo"
+      }
+    }
+  ],
   "now": [
     {
       "received": "2023-02-15T04:38:50Z",
