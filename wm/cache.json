@@ -1915,6 +1915,35 @@
       ]
     }
   ],
+  "notes--1797636522": [
+    {
+      "source": "https://feed.city/c/dan/likes/feed_entries/1771479",
+      "target": "https://benji.dog/notes/1797636522/",
+      "parsed": "2026-12-20T00:01:25.286Z",
+      "type": "like",
+      "name": "dan liked “Reply to https://www.ciccarello.me/posts/2026/12/18/wm-lib/” by benji (via FeedCity)",
+      "published": "2026-12-19T12:02:04Z",
+      "author": {
+        "type": "h-card",
+        "value": "dan",
+        "photo": "https://danielpietzsch.com/assets/images/avatar-2026.jpg",
+        "name": "dan",
+        "url": "https://feed.city/c/dan"
+      },
+      "like-of": {
+        "type": "h-cite",
+        "value": "https://benji.dog/notes/1797636522/",
+        "url": "https://benji.dog/notes/1797636522/",
+        "name": "Reply to https://www.ciccarello.me/posts/2026/12/18/wm-lib/",
+        "author": {
+          "type": "h-card",
+          "value": "benji",
+          "url": "/feed?url=https://benji.dog/all.xml",
+          "name": "benji"
+        }
+      }
+    }
+  ],
   "the-trail-of-political-consciousness": [
     {
       "source": "https://www.benji.dog/bookmarks/1761333656-zine-machine/",
